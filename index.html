@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Calculator</title>
+    <script type="text/javascript" src="Javascript.js"></script>
+</head>
+<body>
+    <form onsubmit="return calculateEMI()">
+        <h1>EMI Calculator</h1>
+        <table>
+            <tr>
+                <td><label id="l_principle">principal Amonunt in Rs.</label></td>
+                <td><input type="number" id="principalAmount" placeholder="principal Amount" required></td>
+            </tr>
+             <tr>
+                <td><label id="l_interestRate">Interest per Annum</label></td>
+                <td><input type="number" id="interestRate" placeholder="Interest Rate" required></td>
+            </tr>
+            <tr>
+                <td><label id="l_tenure">Tenure in months</label></td>
+                <td><input type="number" id="tenure" placeholder="Months" required></td>
+            </tr>
+            <tr>
+                 <td align="right"><input type="submit" id="submit" value="calculate"></td>
+                <td align="left"><input type="submit" id="submit" value="calculate"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><div id ="result"></div></td>
+            </tr>
+        </table>
+    </form>
+    
+</body>
+</html>
